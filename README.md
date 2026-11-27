@@ -1,15 +1,15 @@
 # Card Vault
 
-An Inscryption mod that adds a **Card Vault** node to the Act 1 map. Lock up to 3 cards from your deck in an old iron-bound chest, and take them back the next time you find a vault — later in the same run, or in a future run.
+An Inscryption mod that adds a **Card Vault** node to the Act 1 map. Lock up to 3 cards from your deck in an old iron-bound chest, and take them back the next time you find a vault  later in the same run, or in a future run.
 
 ## How it plays
 
 When you reach a Card Vault, Leshy describes an old chest on the table:
 
-- **The chest row** — cards you stored earlier lie face-up behind the slab. **Click a card to take it back** into your deck.
-- **The slab** — click it to spread out your deck and pick a card.
-- **The stone** — press it to lock the card on the slab inside the chest. It then shows up in the chest row, so you can still change your mind.
-- **Leave** — press the stone with the slab empty.
+- **The chest row**  cards you stored earlier lie face-up behind the slab. **Click a card to take it back** into your deck.
+- **The slab**  click it to spread out your deck and pick a card.
+- **The stone**  press it to lock the card on the slab inside the chest. It then shows up in the chest row, so you can still change your mind.
+- **Leave**  press the stone with the slab empty.
 
 Cards keep their upgrades in the chest: Goobert's paint, campfire buffs, sigils added at the sigil stones, and so on.
 
@@ -50,7 +50,7 @@ Requires [BepInExPack Inscryption](https://thunderstore.io/c/inscryption/p/BepIn
 
 ## How it works
 
-The node is registered with the Inscryption API's `NewNodeManager`. On the table it reuses the game's own pieces — the sacrifice altar's card slab and confirm stone, the deck pile, and the reward-card prefab — so it looks and plays like a vanilla node. The chest's contents are saved in the API's modded save file with the game's own serializer, so card modifications survive between runs.
+The node is registered with the Inscryption API's `NewNodeManager`. On the table it reuses the game's own pieces  the sacrifice altar's card slab and confirm stone, the deck pile, and the reward-card prefab  so it looks and plays like a vanilla node. The chest's contents are saved in the API's modded save file with the game's own serializer, so card modifications survive between runs.
 
 ## License
 
